@@ -14,10 +14,7 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**No patch has been published yet.** Version 0.1.2 is built and in testing. When it is released, the download will be on the
-[Releases](https://github.com/retro-trans/Hexamoon-Guardians/releases) page. Until then you can [build it](#translate-it) from your own discs.
-
-Version 0.1.2 covers:
+**[Download v0.8.0](https://github.com/retro-trans/Hexamoon-Guardians/releases/tag/v0.8.0)**, the first public release. It covers:
 
 - All dialogue, narration, choices and battle lines: 16,426 script entries.
 - All 122 messages the player sees from the program: saving, options, memory card, disc change and battle quotes.
@@ -31,10 +28,15 @@ The voices stay in Japanese. A few pieces of writing are kept as art, such as th
 
 The game has two discs, and each one needs its own patch.
 
+**The easy way:** in [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), select **Automatic**, refresh the catalog
+and choose the `.bin` of your own Japanese disc 1. Choose **Latest**, **Original format** and a new output file. Then do the same with disc 2.
+
+**By hand:** use the patch for each disc.
+
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PlayStation | Disc 1 (SLPS-02641) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Hexamoon Guardians (English) v0.1.2 (Disc 1).xdelta` (not published yet) |
-| PlayStation | Disc 2 (SLPS-02642) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Hexamoon Guardians (English) v0.1.2 (Disc 2).xdelta` (not published yet) |
+| PlayStation | Disc 1 (SLPS-02641) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Hexamoon-Guardians-English-v0.8.0-Disc1.xdelta` |
+| PlayStation | Disc 2 (SLPS-02642) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Hexamoon-Guardians-English-v0.8.0-Disc2.xdelta` |
 
 Your `.bin` files must match these values. The patch refuses a disc that does not.
 
@@ -46,7 +48,7 @@ Your `.bin` files must match these values. The patch refuses a disc that does no
 
 Use Delta Patcher, or xdelta3 on the command line. Do the same for disc 2:
 
-    xdelta3 -d -s "Hexamoon Guardians (Japan) (Disc 1).bin" "Hexamoon Guardians (English) v0.1.2 (Disc 1).xdelta" "Hexamoon Guardians (English) (Disc 1).bin"
+    xdelta3 -d -s "Hexamoon Guardians (Japan) (Disc 1).bin" Hexamoon-Guardians-English-v0.8.0-Disc1.xdelta "Hexamoon Guardians (English) (Disc 1).bin"
 
 Copy each original `.cue` and change the file name inside it to the new `.bin`.
 
@@ -92,11 +94,11 @@ py -3.11 tools/verify.py --disc 1
 py -3.11 tools/verify.py --disc 2
 
 # 4. make the patches, and update the English copies in this repository
-py -3.11 tools/make_patch.py 0.1.2 path/to/xdelta3.exe
+py -3.11 tools/make_patch.py 0.8.0 path/to/xdelta3.exe
 py -3.11 tools/strip_jp.py
 ```
 
-Without any changes this rebuilds the exact 0.1.2 discs above. The finished discs and patches are in `work/output`.
+Without any changes this rebuilds the exact 0.8.0 discs above. The finished discs and patches are in `work/output`.
 
 ## What is here
 
@@ -161,7 +163,7 @@ No official English names were found, so names follow the myths they are taken f
 | Human proofreading | not started. The script has had three machine passes: accuracy, editing, proofreading |
 | Playtesting | partial, in DuckStation only |
 
-**Played in English:** Episodes 1 to 3 with their battles, saving and loading, and the options, on versions 0.1.0 and 0.1.1. The changes in 0.1.2
+**Played in English:** Episodes 1 to 3 with their battles, saving and loading, and the options, on test builds 0.1.0 and 0.1.1. The later changes
 were checked in the game, except one line in battle 2. The opening pages of nearly every other scene, and the ending with its credits, were
 seen by jumping to them.
 

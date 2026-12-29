@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.8.0 - 2026-12-29
+First public release. Both disc images are the same as 0.1.2, byte for byte; only the version number is new. It includes everything listed under 0.1.0, 0.1.1 and 0.1.2, which were not released.
+
 ## 0.1.2 - 2026-12-29
 Fixes from a second look at every playtest screenshot.
 - Tools: the archive codec is now fully our own code, and the C helpers are compiled on first use. A clean copy of the repository rebuilds the same discs.

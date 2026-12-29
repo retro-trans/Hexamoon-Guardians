@@ -1,4 +1,5 @@
-# Status - build 0.1.2 (2026-12-29)
+# Status - version 0.8.0 (2026-12-29)
+The first public release. The discs are the same as test build 0.1.2.
 Done: extraction, font, translation, accuracy + editorial + proofreading passes, graphics, both discs built and verified. Playtest: Episodes 1-3 and their battles cleared in normal play. Coverage: docs/coverage.md.
 
 ## Rebuild from scratch

@@ -1,4 +1,4 @@
-# Coverage - build 0.1.2
+# Coverage - version 0.8.0 (same discs as test build 0.1.2)
 
 ## Translation
 | Source | Records | Translated | Kept |
