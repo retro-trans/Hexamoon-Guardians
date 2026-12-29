@@ -1,0 +1,144 @@
+{
+ "dialogue": {
+  "nameplate": {
+   "x": 8,
+   "y": 173,
+   "w": 65,
+   "h": 15,
+   "note": "image: entry 88 / item 1012, 64x16 cells"
+  },
+  "text": {
+   "x": 8,
+   "y": 190,
+   "w": 304,
+   "h": 46,
+   "note": "3 lines, pitch 15, 304 px, auto-wrap by pixel"
+  },
+  "page_icon": {
+   "x": 302,
+   "y": 222,
+   "w": 13,
+   "h": 14,
+   "note": "image"
+  }
+ },
+ "choice": {
+  "cursor": {
+   "x": 8,
+   "y": 192,
+   "w": 300,
+   "h": 15,
+   "note": "highlight bar, one row; rows start with 8 spaces = 24 px"
+  },
+  "choices": {
+   "x": 32,
+   "y": 190,
+   "w": 280,
+   "h": 46,
+   "note": "up to 3 rows, 280 px"
+  }
+ },
+ "options": {
+  "labels": {
+   "x": 68,
+   "y": 99,
+   "w": 97,
+   "h": 46,
+   "note": "text 80013bf4, 80013c14; padded with spaces to the ON/OFF cells"
+  },
+  "values": {
+   "x": 174,
+   "y": 99,
+   "w": 75,
+   "h": 31,
+   "note": "ON/OFF must stay full-width"
+  }
+ },
+ "save_list": {
+  "prompt": {
+   "x": 20,
+   "y": 14,
+   "w": 280,
+   "h": 14,
+   "note": "text"
+  },
+  "slots": {
+   "x": 20,
+   "y": 29,
+   "w": 280,
+   "h": 150,
+   "note": "10 slots, pitch 15"
+  },
+  "cancel": {
+   "x": 20,
+   "y": 179,
+   "w": 280,
+   "h": 14,
+   "note": "text"
+  }
+ },
+ "load_list": {
+  "prompt": {
+   "x": 20,
+   "y": 14,
+   "w": 280,
+   "h": 14,
+   "note": "text"
+  },
+  "slots": {
+   "x": 20,
+   "y": 29,
+   "w": 280,
+   "h": 150,
+   "note": "10 slots, pitch 15; time + chapter name (max 11 characters)"
+  },
+  "return": {
+   "x": 20,
+   "y": 179,
+   "w": 280,
+   "h": 14,
+   "note": "text"
+  }
+ },
+ "battle_command": {
+  "commands": {
+   "x": 238,
+   "y": 20,
+   "w": 68,
+   "h": 117,
+   "note": "image item 1006/1007 strips"
+  },
+  "status": {
+   "x": 191,
+   "y": 184,
+   "w": 115,
+   "h": 48,
+   "note": "unit name strip + FOYSON / VOLTAGE (image, already English)"
+  }
+ },
+ "battle_attack": {
+  "attack_name": {
+   "x": 41,
+   "y": 161,
+   "w": 131,
+   "h": 18,
+   "note": "image item 1008 strips"
+  },
+  "numbers": {
+   "x": 174,
+   "y": 151,
+   "w": 136,
+   "h": 29,
+   "note": "OFF / HIT / CRI (image, already English)"
+  }
+ },
+ "disc_swap": {
+  "message": {
+   "x": 68,
+   "y": 114,
+   "w": 170,
+   "h": 14,
+   "note": "text"
+  }
+ }
+}

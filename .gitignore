@@ -1,0 +1,23 @@
+# original discs and anything taken from them
+*.bin
+*.cue
+/incoming/
+/work/source/
+/work/translation/en/images/
+/work/ui/images/
+/work/ui/screens/
+# Japanese working files: only the *.en.json copies are committed (tools/strip_jp.py)
+/work/translation/en/text/
+/work/translation/en/review/
+/work/translation/**/*.jp.json
+# local builds, saves and playtest runs
+/work/output/
+/work/emulator/
+/work/playtests/
+*.mcd
+*.xdelta
+*.tmp
+# compiled helpers
+*.dll
+__pycache__/
+*.log
